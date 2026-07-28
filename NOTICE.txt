@@ -1,0 +1,7 @@
+THIRD-PARTY MATERIAL AND RIGHTS NOTICE
+
+The CC BY 4.0 grant in LICENSE-DATA.txt covers only the original database selection, arrangement, normalization, field definitions, and annotations contributed by Robotaxi Price Index. It does not license or grant rights in third-party articles, reports, PDFs, websites, trademarks, logos, service names, underlying measurements, or other material reached through source URLs.
+
+Factual claims and short source labels are included for identification and provenance. Source publishers retain any rights they may hold. Users must evaluate copyright, database rights, contract terms, trademark rules, privacy, and other restrictions for their own jurisdiction and use. A source link is not an endorsement, and availability of source content may change.
+
+The website code and visual design are not included in this data license. No patent, trademark, publicity, privacy, or endorsement rights are granted.

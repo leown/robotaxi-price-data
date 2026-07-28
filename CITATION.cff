@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Robotaxi Price Index Public Dataset"
+type: dataset
+version: "1.0.0"
+date-released: 2026-07-23
+authors:
+  - name: "Robotaxi Price Index"
+url: "https://robotaxiprice.com/dataset/"
+license: CC-BY-4.0

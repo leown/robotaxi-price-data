@@ -1,0 +1,499 @@
+{
+  "metadata": {
+    "date_modified": "2026-07-23",
+    "description": "Dated robotaxi passenger-fare observations, vehicle-cost evidence and unit-economics targets curated by Robotaxi Price Index.",
+    "homepage": "https://robotaxiprice.com/dataset/",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "publisher": "Robotaxi Price Index",
+    "record_count": 12,
+    "relationship_count": 22,
+    "source_count": 20,
+    "spatial_coverage": "United States; Austin, Dallas, and San Francisco market observations",
+    "temporal_coverage": "2024-10/2026-04-21",
+    "title": "Robotaxi Price Index Public Dataset",
+    "version": "1.0.0"
+  },
+  "observation_sources": [
+    {
+      "observation_id": "obs-economics-cybercab-operating-target-2024-10",
+      "source_id": "src-5754e974456e0cfa",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-dynamic-2025-07-31",
+      "source_id": "src-f98296d161a9c5fb",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-dynamic-2025-07-31",
+      "source_id": "src-99708cbd3151afd9",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-flat-2025-06-22",
+      "source_id": "src-75afd7e701853965",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-flat-2025-06-22",
+      "source_id": "src-051e490c5ac9c673",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-flat-2025-07-14",
+      "source_id": "src-26c19894d84560d9",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-flat-2025-07-14",
+      "source_id": "src-1ad2a930aca8d0e4",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-rate-2026-03-07",
+      "source_id": "src-5a5905e88599c4d7",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-rate-2026-03-07",
+      "source_id": "src-f4cc61e70225b90c",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-rate-2026-03-12",
+      "source_id": "src-279fe30a72ef9d9b",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-austin-tesla-rate-2026-03-12",
+      "source_id": "src-ea4d42517e83e169",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-fare-dallas-tesla-waymo-2026-04",
+      "source_id": "src-9ca8d0447febebff",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-dallas-tesla-waymo-2026-04",
+      "source_id": "src-bfa9b5e5e8f7b401",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-fare-sf-bay-tesla-daily-average-range-2026-04-21",
+      "source_id": "src-36d3e3213f4b7c87",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-sf-uber-benchmark-2025-06",
+      "source_id": "src-dac0d082eebbd15f",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-sf-uber-benchmark-2025-06",
+      "source_id": "src-34f5bd83fb187422",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-fare-sf-waymo-average-2025-06",
+      "source_id": "src-dac0d082eebbd15f",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-fare-sf-waymo-average-2025-06",
+      "source_id": "src-a5798ed35933cc6c",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-vehicle-cybercab-target-2024-10",
+      "source_id": "src-5d7a0fa1cc638862",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-vehicle-cybercab-target-2024-10",
+      "source_id": "src-5754e974456e0cfa",
+      "source_role": "supporting"
+    },
+    {
+      "observation_id": "obs-vehicle-waymo-estimate-2025",
+      "source_id": "src-ec37bc46a0f54ed3",
+      "source_role": "primary"
+    },
+    {
+      "observation_id": "obs-vehicle-waymo-estimate-2025",
+      "source_id": "src-aab81f8b6ea34977",
+      "source_role": "supporting"
+    }
+  ],
+  "observations": [
+    {
+      "category": "unit_economics",
+      "currency": "USD",
+      "date_precision": "month",
+      "description": "≈ $0.20 per mile (Musk projection; not a current measured cost)",
+      "geography": "United States",
+      "observation_date": "2024-10",
+      "observation_id": "obs-economics-cybercab-operating-target-2024-10",
+      "observation_type": "executive_operating_cost_target",
+      "scope_note": "Long-term projection; not a current measured operating cost.",
+      "service": "Tesla Cybercab — long-term operating-cost target",
+      "source_data_paths": [
+        "economics.json[0]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": 0.2,
+      "value_text": "≈ $0.20 per mile (Musk projection; not a current measured cost)",
+      "value_unit": "USD/mile"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "day",
+      "description": "Dynamic trip pricing replaces the flat fare; one reported 11-mile quote was $13.71",
+      "geography": "Austin, TX",
+      "observation_date": "2025-07-31",
+      "observation_id": "obs-fare-austin-tesla-dynamic-2025-07-31",
+      "observation_type": "pricing_event",
+      "scope_note": "Historical reported pricing event.",
+      "service": "Tesla Robotaxi",
+      "source_data_paths": [
+        "cities.json.austin.timeline[2]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": null,
+      "value_text": "Dynamic trip pricing replaces the flat fare; one reported 11-mile quote was $13.71",
+      "value_unit": "pricing_event"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "day",
+      "description": "Tesla Robotaxi launches in Austin with flat $4.20-per-ride pricing",
+      "geography": "Austin, TX",
+      "observation_date": "2025-06-22",
+      "observation_id": "obs-fare-austin-tesla-flat-2025-06-22",
+      "observation_type": "pricing_event",
+      "scope_note": "Historical reported pricing event.",
+      "service": "Tesla Robotaxi",
+      "source_data_paths": [
+        "cities.json.austin.timeline[0]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": null,
+      "value_text": "Tesla Robotaxi launches in Austin with flat $4.20-per-ride pricing",
+      "value_unit": "pricing_event"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "day",
+      "description": "Flat fare raised about 65% to $6.90 as the Austin service area expanded",
+      "geography": "Austin, TX",
+      "observation_date": "2025-07-14",
+      "observation_id": "obs-fare-austin-tesla-flat-2025-07-14",
+      "observation_type": "pricing_event",
+      "scope_note": "Historical reported pricing event.",
+      "service": "Tesla Robotaxi",
+      "source_data_paths": [
+        "cities.json.austin.timeline[1]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": null,
+      "value_text": "Flat fare raised about 65% to $6.90 as the Austin service area expanded",
+      "value_unit": "pricing_event"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "day",
+      "description": "A short-lived structure was reported at $3.25 base + $1.00 per mile",
+      "geography": "Austin, TX",
+      "observation_date": "2026-03-07",
+      "observation_id": "obs-fare-austin-tesla-rate-2026-03-07",
+      "observation_type": "pricing_event",
+      "scope_note": "Historical reported pricing event.",
+      "service": "Tesla Robotaxi",
+      "source_data_paths": [
+        "cities.json.austin.timeline[3]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": null,
+      "value_text": "A short-lived structure was reported at $3.25 base + $1.00 per mile",
+      "value_unit": "pricing_event"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "day",
+      "description": "Rate reported on March 12, 2026; a dated snapshot, not a guarantee of current app pricing.",
+      "geography": "Austin, TX",
+      "observation_date": "2026-03-12",
+      "observation_id": "obs-fare-austin-tesla-rate-2026-03-12",
+      "observation_type": "base_plus_distance_rate",
+      "scope_note": "Base is USD 3.00 and distance rate is USD 1.40/mile; dated snapshot only.",
+      "service": "Tesla Robotaxi",
+      "source_data_paths": [
+        "cities.json.austin.current",
+        "cities.json.austin.timeline[4]",
+        "fares.json[1]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": 3.0,
+      "value_text": "$3.00 base + $1.40 per mile",
+      "value_unit": "USD base plus USD/mile"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "month",
+      "description": "Single reported route comparison from April 2026; not a rate card or fixed formula.",
+      "geography": "Dallas, TX",
+      "observation_date": "2026-04",
+      "observation_id": "obs-fare-dallas-tesla-waymo-2026-04",
+      "observation_type": "single_trip_comparison",
+      "scope_note": "One 2.25-mile route; no citywide fare formula is inferred.",
+      "service": "Tesla Robotaxi vs Waymo",
+      "source_data_paths": [
+        "cities.json.dallas.current",
+        "fares.json[0]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": null,
+      "value_text": "Tesla $6.15 vs Waymo $13.93 for the same 2.25-mile trip",
+      "value_unit": "trip_comparison"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "day",
+      "description": "Observed daily-average range from March 1 to April 14, 2026; not the minimum and maximum individual fares.",
+      "geography": "San Francisco Bay Area",
+      "observation_date": "2026-04-21",
+      "observation_id": "obs-fare-sf-bay-tesla-daily-average-range-2026-04-21",
+      "observation_type": "daily_average_range",
+      "scope_note": "Measured or reported sample statistic; not a rate card.",
+      "service": "Tesla Robotaxi",
+      "source_data_paths": [
+        "cities.json.san-francisco.averages[2]",
+        "fares.json[2]"
+      ],
+      "value_max": 14.59,
+      "value_min": 8.31,
+      "value_numeric": null,
+      "value_text": "$8.31–$14.59 daily average per ride",
+      "value_unit": "USD/ride"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "month",
+      "description": "Benchmark from the same Obi sample used for the Waymo comparison.",
+      "geography": "San Francisco",
+      "observation_date": "2025-06",
+      "observation_id": "obs-fare-sf-uber-benchmark-2025-06",
+      "observation_type": "sample_average",
+      "scope_note": "Measured or reported sample statistic; not a rate card.",
+      "service": "Uber (human-driven benchmark)",
+      "source_data_paths": [
+        "cities.json.san-francisco.averages[1]",
+        "fares.json[4]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": 15.58,
+      "value_text": "≈ $15.58 average per ride",
+      "value_unit": "USD/ride"
+    },
+    {
+      "category": "passenger_fare",
+      "currency": "USD",
+      "date_precision": "month",
+      "description": "Obi sample average from March 25 to April 25, 2025; not a rate card.",
+      "geography": "San Francisco",
+      "observation_date": "2025-06",
+      "observation_id": "obs-fare-sf-waymo-average-2025-06",
+      "observation_type": "sample_average",
+      "scope_note": "Measured or reported sample statistic; not a rate card.",
+      "service": "Waymo",
+      "source_data_paths": [
+        "cities.json.san-francisco.averages[0]",
+        "fares.json[3]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": 20.43,
+      "value_text": "≈ $20.43 average per ride",
+      "value_unit": "USD/ride"
+    },
+    {
+      "category": "vehicle_cost",
+      "currency": "USD",
+      "date_precision": "month",
+      "description": "Under $30,000 target; not a finalized retail sticker price",
+      "geography": "United States",
+      "observation_date": "2024-10",
+      "observation_id": "obs-vehicle-cybercab-target-2024-10",
+      "observation_type": "manufacturer_price_target",
+      "scope_note": "Forward-looking target or third-party estimate; not a confirmed retail list price.",
+      "service": "Tesla Cybercab — official price target",
+      "source_data_paths": [
+        "vehicles.json[0]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": null,
+      "value_text": "Under $30,000 target; not a finalized retail sticker price",
+      "value_unit": "USD/vehicle"
+    },
+    {
+      "category": "vehicle_cost",
+      "currency": "USD",
+      "date_precision": "year",
+      "description": "> $120,000 analyst estimate reported by TIME; Waymo does not publish a list price",
+      "geography": "United States",
+      "observation_date": "2025",
+      "observation_id": "obs-vehicle-waymo-estimate-2025",
+      "observation_type": "analyst_vehicle_cost_estimate",
+      "scope_note": "Forward-looking target or third-party estimate; not a confirmed retail list price.",
+      "service": "Waymo vehicle with autonomous hardware",
+      "source_data_paths": [
+        "vehicles.json[1]"
+      ],
+      "value_max": null,
+      "value_min": null,
+      "value_numeric": null,
+      "value_text": "> $120,000 analyst estimate reported by TIME; Waymo does not publish a list price",
+      "value_unit": "USD/vehicle"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Not a Tesla App",
+      "source_id": "src-051e490c5ac9c673",
+      "source_tier": "secondary",
+      "url": "https://www.notateslaapp.com/news/2853/first-look-at-teslas-robotaxi-app-and-its-features-photos"
+    },
+    {
+      "name": "Mashable",
+      "source_id": "src-1ad2a930aca8d0e4",
+      "source_tier": "secondary",
+      "url": "https://mashable.com/article/tesla-robotaxi-new-fare"
+    },
+    {
+      "name": "Not a Tesla App",
+      "source_id": "src-26c19894d84560d9",
+      "source_tier": "secondary",
+      "url": "https://www.notateslaapp.com/news/2914/tesla-increases-robotaxi-fare-fee-up-from-420"
+    },
+    {
+      "name": "Not a Tesla App",
+      "source_id": "src-279fe30a72ef9d9b",
+      "source_tier": "secondary",
+      "url": "https://www.notateslaapp.com/news/3779/tesla-raises-robotaxi-price-again-with-40-increase"
+    },
+    {
+      "name": "CMU Safety21",
+      "source_id": "src-34f5bd83fb187422",
+      "source_tier": "secondary",
+      "url": "https://safety21.cmu.edu/2025/06/24/waymo-rides-cost-more-than-uber-or-lyft-and-people-are-paying-anyway/"
+    },
+    {
+      "name": "Obi pricing report",
+      "source_id": "src-36d3e3213f4b7c87",
+      "source_tier": "research",
+      "url": "https://rideobi.com/teslaq1/"
+    },
+    {
+      "name": "TechCrunch",
+      "source_id": "src-5754e974456e0cfa",
+      "source_tier": "secondary",
+      "url": "https://techcrunch.com/2024/10/10/tesla-reveals-20-cybercabs-at-we-robot-event/"
+    },
+    {
+      "name": "Not a Tesla App",
+      "source_id": "src-5a5905e88599c4d7",
+      "source_tier": "secondary",
+      "url": "https://www.notateslaapp.com/news/3757/tesla-increases-robotaxi-base-fare-drastically-increasing-short"
+    },
+    {
+      "name": "CNBC",
+      "source_id": "src-5d7a0fa1cc638862",
+      "source_tier": "secondary",
+      "url": "https://www.cnbc.com/2024/10/10/elon-musk-hypes-a-30000-tesla-cybercab-robovan-at-robotaxi-event.html"
+    },
+    {
+      "name": "Mashable",
+      "source_id": "src-75afd7e701853965",
+      "source_tier": "secondary",
+      "url": "https://mashable.com/article/tesla-robotaxi-launch-austin-price"
+    },
+    {
+      "name": "TeslaNorth",
+      "source_id": "src-99708cbd3151afd9",
+      "source_tier": "secondary",
+      "url": "https://teslanorth.com/2025/07/31/tesla-robotaxi-dynamic-pricing-explained-heres-what-rides-cost/"
+    },
+    {
+      "name": "Electric Vehicles",
+      "source_id": "src-9ca8d0447febebff",
+      "source_tier": "secondary",
+      "url": "https://eletric-vehicles.com/tesla/tesla-undercuts-waymo-by-half-in-first-dallas-fare-comparison/"
+    },
+    {
+      "name": "TechCrunch",
+      "source_id": "src-a5798ed35933cc6c",
+      "source_tier": "secondary",
+      "url": "https://techcrunch.com/2025/06/12/waymo-rides-cost-more-than-uber-or-lyft-and-people-are-paying-anyway/"
+    },
+    {
+      "name": "Waymo sixth-generation Driver",
+      "source_id": "src-aab81f8b6ea34977",
+      "source_tier": "primary",
+      "url": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver"
+    },
+    {
+      "name": "Torque News",
+      "source_id": "src-bfa9b5e5e8f7b401",
+      "source_tier": "secondary",
+      "url": "https://www.torquenews.com/1/day-one-data-teslas-unsupervised-robotaxi-service-dallas-based-single-receipt"
+    },
+    {
+      "name": "Obi pricing report",
+      "source_id": "src-dac0d082eebbd15f",
+      "source_tier": "research",
+      "url": "https://rideobi.com/wp-content/uploads/2025/10/Obi-Report-Pricing-Insights-On-Waymo-Uber-and-Lyft.pdf"
+    },
+    {
+      "name": "BASENOR",
+      "source_id": "src-ea4d42517e83e169",
+      "source_tier": "secondary",
+      "url": "https://www.basenor.com/blogs/news/tesla-robotaxi-pricing-changes-in-austin-what-youll-pay-now"
+    },
+    {
+      "name": "TIME",
+      "source_id": "src-ec37bc46a0f54ed3",
+      "source_tier": "secondary",
+      "url": "https://time.com/collections/time100-companies-2025/7289599/waymo/"
+    },
+    {
+      "name": "TheStreet",
+      "source_id": "src-f4cc61e70225b90c",
+      "source_tier": "secondary",
+      "url": "https://www.thestreet.com/latest-news/tesla-robotaxi-prices-just-jumped-here-is-what-riders-pay-now"
+    },
+    {
+      "name": "Not a Tesla App",
+      "source_id": "src-f98296d161a9c5fb",
+      "source_tier": "secondary",
+      "url": "https://www.notateslaapp.com/news/2972/tesla-introduces-robotaxi-dynamic-pricing-still-far-cheaper-than-competitors"
+    }
+  ]
+}
