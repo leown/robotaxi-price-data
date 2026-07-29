@@ -1,6 +1,6 @@
 # Robotaxi Price Index Public Dataset
 
-Version 1.0.0; data updated 2026-07-23.
+Version 1.0.1; data updated 2026-07-23.
 
 This release contains 12 deduplicated observations and 20 cited sources. It is generated deterministically from the site's `data/*.json` files by `export_dataset.py` using only Python's standard library.
 
@@ -25,3 +25,11 @@ Run `python export_dataset.py`, then `python -m unittest discover -s tests -v`. 
 ## Scope
 
 Observations are dated evidence snapshots, not live quotes. Single trips are not rate cards; estimates and targets are not measured current costs. Follow source URLs and verify operator apps before using fare information.
+
+## Public mirrors
+
+- Interactive dataset: https://robotaxiprice.com/dataset/
+- GitHub repository: https://github.com/leown/robotaxi-price-data
+- Kaggle dataset: https://www.kaggle.com/datasets/leowatsonleo/robotaxi-fares-and-cost-benchmarks
+
+Version 1.0.1 adds public archive metadata and mirror links; observation values are unchanged from 1.0.0.

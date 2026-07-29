@@ -12,7 +12,7 @@
     "spatial_coverage": "United States; Austin, Dallas, and San Francisco market observations",
     "temporal_coverage": "2024-10/2026-04-21",
     "title": "Robotaxi Price Index Public Dataset",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "observation_sources": [
     {
